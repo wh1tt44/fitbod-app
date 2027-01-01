@@ -1,7 +1,7 @@
 // Keeps a copy of the app on the phone, so it opens fast and without a signal.
 // Only the app itself is kept here. What is logged lives in the browser's storage and is not touched.
-const VERSION = 'fitbod-f3e8f700';
-const FILES = ["./","./app-f3e8f700.js","./fonts/Barlow_500Medium.bdffb48240a3383080812d6830ff6f54.ttf","./fonts/Barlow_700Bold.72871854aabdd7a79c4fc5038cb4faaf.ttf","./fonts/BarlowCondensed_800ExtraBold_Italic.789b77fd7ccff4079bc230485b366a0d.ttf","./fonts/MaterialCommunityIcons.6e435534bd35da5fef04168860a9b8fa.ttf","./manifest.webmanifest"];
+const VERSION = 'fitbod-eca76835';
+const FILES = ["./","./app-eca76835.js","./fonts/Barlow_500Medium.bdffb48240a3383080812d6830ff6f54.ttf","./fonts/Barlow_700Bold.72871854aabdd7a79c4fc5038cb4faaf.ttf","./fonts/BarlowCondensed_800ExtraBold_Italic.789b77fd7ccff4079bc230485b366a0d.ttf","./fonts/MaterialCommunityIcons.6e435534bd35da5fef04168860a9b8fa.ttf","./manifest.webmanifest"];
 const PATIENCE_MS = 2500;
 
 self.addEventListener('install', (event) => {
